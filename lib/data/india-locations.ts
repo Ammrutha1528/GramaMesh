@@ -1,0 +1,43 @@
+export interface IndiaStateEntry {
+  state: string;
+  districts: string[];
+}
+
+export const INDIA_STATES_AND_DISTRICTS: IndiaStateEntry[] = [
+  { state: "Andhra Pradesh", districts: ["Anantapur", "Chittoor", "East Godavari", "Guntur", "Krishna", "Kurnool", "Nellore", "Prakasam", "Srikakulam", "Visakhapatnam", "Vizianagaram", "West Godavari", "YSR Kadapa"] },
+  { state: "Arunachal Pradesh", districts: ["Changlang", "East Kameng", "East Siang", "Itanagar", "Lohit", "Papum Pare", "Tawang", "West Kameng"] },
+  { state: "Assam", districts: ["Barpeta", "Cachar", "Dibrugarh", "Goalpara", "Jorhat", "Kamrup", "Kamrup Metropolitan", "Nagaon", "Sivasagar", "Sonitpur", "Tinsukia"] },
+  { state: "Bihar", districts: ["Aurangabad", "Begusarai", "Bhagalpur", "Darbhanga", "Gaya", "Muzaffarpur", "Nalanda", "Patna", "Purnia", "Rohtas", "Samastipur", "Saran"] },
+  { state: "Chhattisgarh", districts: ["Bastar", "Bilaspur", "Dhamtari", "Durg", "Janjgir-Champa", "Korba", "Raigarh", "Raipur", "Rajnandgaon"] },
+  { state: "Goa", districts: ["North Goa", "South Goa"] },
+  { state: "Gujarat", districts: ["Ahmedabad", "Amreli", "Anand", "Banaskantha", "Bharuch", "Bhavnagar", "Gandhinagar", "Jamnagar", "Junagadh", "Kutch", "Mehsana", "Rajkot", "Surat", "Vadodara"] },
+  { state: "Haryana", districts: ["Ambala", "Faridabad", "Gurugram", "Hisar", "Jhajjar", "Karnal", "Kurukshetra", "Panipat", "Rohtak", "Sonipat", "Yamunanagar"] },
+  { state: "Himachal Pradesh", districts: ["Bilaspur", "Chamba", "Hamirpur", "Kangra", "Kullu", "Mandi", "Shimla", "Sirmaur", "Solan", "Una"] },
+  { state: "Jharkhand", districts: ["Bokaro", "Deoghar", "Dhanbad", "Dumka", "East Singhbhum", "Giridih", "Hazaribagh", "Palamu", "Ranchi", "West Singhbhum"] },
+  { state: "Karnataka", districts: ["Ballari", "Belagavi", "Bengaluru Rural", "Bengaluru Urban", "Bidar", "Dakshina Kannada", "Dharwad", "Kalaburagi", "Mandya", "Mysuru", "Shivamogga", "Tumakuru", "Udupi"] },
+  { state: "Kerala", districts: ["Alappuzha", "Ernakulam", "Idukki", "Kannur", "Kasaragod", "Kollam", "Kottayam", "Kozhikode", "Malappuram", "Palakkad", "Pathanamthitta", "Thiruvananthapuram", "Thrissur", "Wayanad"] },
+  { state: "Madhya Pradesh", districts: ["Bhopal", "Gwalior", "Indore", "Jabalpur", "Rewa", "Sagar", "Satna", "Ujjain", "Vidisha"] },
+  { state: "Maharashtra", districts: ["Ahmednagar", "Akola", "Amravati", "Aurangabad", "Kolhapur", "Latur", "Mumbai", "Nagpur", "Nanded", "Nashik", "Pune", "Raigad", "Satara", "Solapur", "Thane"] },
+  { state: "Manipur", districts: ["Bishnupur", "Churachandpur", "Imphal East", "Imphal West", "Thoubal"] },
+  { state: "Meghalaya", districts: ["East Garo Hills", "East Khasi Hills", "Ri Bhoi", "West Garo Hills", "West Jaintia Hills"] },
+  { state: "Mizoram", districts: ["Aizawl", "Champhai", "Lunglei", "Serchhip"] },
+  { state: "Nagaland", districts: ["Dimapur", "Kohima", "Mokokchung", "Mon", "Tuensang"] },
+  { state: "Odisha", districts: ["Balasore", "Bhadrak", "Cuttack", "Ganjam", "Jajpur", "Khordha", "Koraput", "Mayurbhanj", "Puri", "Sambalpur", "Sundargarh"] },
+  { state: "Punjab", districts: ["Amritsar", "Bathinda", "Ferozepur", "Gurdaspur", "Hoshiarpur", "Jalandhar", "Ludhiana", "Mohali", "Patiala", "Sangrur"] },
+  { state: "Rajasthan", districts: ["Ajmer", "Alwar", "Bikaner", "Jaipur", "Jaisalmer", "Jodhpur", "Kota", "Nagaur", "Pali", "Sikar", "Udaipur"] },
+  { state: "Sikkim", districts: ["East Sikkim", "North Sikkim", "South Sikkim", "West Sikkim"] },
+  { state: "Tamil Nadu", districts: ["Chennai", "Coimbatore", "Cuddalore", "Erode", "Kanchipuram", "Kanyakumari", "Madurai", "Salem", "Thanjavur", "Tiruchirappalli", "Tirunelveli", "Vellore"] },
+  { state: "Telangana", districts: ["Adilabad", "Bhadradri Kothagudem", "Hyderabad", "Jagtial", "Jangaon", "Kamareddy", "Karimnagar", "Khammam", "Mahabubnagar", "Mancherial", "Medak", "Medchal-Malkajgiri", "Nalgonda", "Nizamabad", "Peddapalli", "Rajanna Sircilla", "Rangareddy", "Sangareddy", "Siddipet", "Suryapet", "Vikarabad", "Warangal", "Yadadri Bhuvanagiri"] },
+  { state: "Tripura", districts: ["Dhalai", "Gomati", "North Tripura", "South Tripura", "West Tripura"] },
+  { state: "Uttar Pradesh", districts: ["Agra", "Aligarh", "Allahabad (Prayagraj)", "Bareilly", "Ghaziabad", "Gorakhpur", "Jhansi", "Kanpur", "Lucknow", "Mathura", "Meerut", "Moradabad", "Noida (Gautam Buddha Nagar)", "Varanasi"] },
+  { state: "Uttarakhand", districts: ["Almora", "Chamoli", "Dehradun", "Haridwar", "Nainital", "Pauri Garhwal", "Tehri Garhwal", "Udham Singh Nagar"] },
+  { state: "West Bengal", districts: ["Bankura", "Bardhaman", "Darjeeling", "Hooghly", "Howrah", "Jalpaiguri", "Kolkata", "Malda", "Murshidabad", "Nadia", "North 24 Parganas", "South 24 Parganas"] },
+  { state: "Andaman and Nicobar Islands", districts: ["Nicobar", "North and Middle Andaman", "South Andaman"] },
+  { state: "Chandigarh", districts: ["Chandigarh"] },
+  { state: "Dadra and Nagar Haveli and Daman and Diu", districts: ["Dadra and Nagar Haveli", "Daman", "Diu"] },
+  { state: "Delhi", districts: ["Central Delhi", "East Delhi", "New Delhi", "North Delhi", "South Delhi", "West Delhi"] },
+  { state: "Jammu and Kashmir", districts: ["Anantnag", "Baramulla", "Jammu", "Kathua", "Pulwama", "Srinagar", "Udhampur"] },
+  { state: "Ladakh", districts: ["Kargil", "Leh"] },
+  { state: "Lakshadweep", districts: ["Lakshadweep"] },
+  { state: "Puducherry", districts: ["Karaikal", "Mahe", "Puducherry", "Yanam"] },
+];
